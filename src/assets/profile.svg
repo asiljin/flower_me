@@ -1,0 +1,8 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="160" fill="#F6EFE8"/>
+  <rect x="70" y="70" width="500" height="500" rx="126" fill="#E7D7CB"/>
+  <circle cx="320" cy="258" r="104" fill="#B58F82"/>
+  <path d="M150 552C174 436 242 384 320 384C398 384 466 436 490 552H150Z" fill="#8D6A62"/>
+  <path d="M203 136C246 88 314 70 382 92C459 117 500 184 490 259C468 224 433 205 386 202C339 199 315 182 294 153C276 183 247 201 205 207C194 183 195 158 203 136Z" fill="#3B3030"/>
+  <text x="320" y="604" text-anchor="middle" fill="#3B3030" font-family="Arial, sans-serif" font-size="42" font-weight="700">ASYLZHAN</text>
+</svg>

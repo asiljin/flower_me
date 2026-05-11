@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+vite.out.log
+vite.err.log
+email-server.out.log
+email-server.err.log
+flowerme.tar.gz
